@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/github-banner-pixel.gif" alt="Jeerasak Ananta, Backend AI Engineer: pixel art of a developer working at a desk" width="100%" />
+
 # Hi there, I'm **Jeerasak Ananta** 👋
 
 ### Software Engineer · HomeLab Enthusiast
