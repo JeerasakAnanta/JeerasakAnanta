@@ -4,7 +4,7 @@
 % Compile (with phone):        pdflatex "\def\cvphone{<number>}\input{cv_jeerasak.tex}"
 % The phone number is never stored in this repository; see scripts/build-cv.sh.
 %-------------------------------------------------------------
-\documentclass[11pt]{article}
+\documentclass[10pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -71,7 +71,7 @@
 %---------- HEADING ----------
 \begin{center}
     \textbf{\Huge \scshape Jeerasak Ananta} \\ \vspace{2pt}
-    \small Backend AI Engineer \quad|\quad Bangkok, Thailand \\ \vspace{2pt}
+    \small Backend AI Engineer \quad$|$\quad Bangkok, Thailand \\ \vspace{2pt}
     \small \ifdefined\cvphone \cvphone\ $|$\ \fi
     \href{mailto:jeerasakananta@gmail.com}{\underline{jeerasakananta@gmail.com}} $|$
     \href{https://linkedin.com/in/jeerasakananta}{\underline{linkedin.com/in/jeerasakananta}} $|$
@@ -81,9 +81,9 @@
 
 %---------- SUMMARY ----------
 \section{Summary}
-\small{Backend AI Engineer with 3 years of hands-on experience building production RAG chatbots, LLM-powered automation, and
-internal enterprise systems in banking, healthcare, and HR. Strong in Python/FastAPI, LangChain/LangGraph, vector search (Qdrant),
-and GitLab CI/CD with Docker. Guest lecturer on RAG systems; B.Sc. Computer Science with GPA 3.97.}
+\small{Backend AI Engineer building RAG chatbots and LLM applications with Python, FastAPI, LangChain and Docker.
+Experience across banking, public health and university projects, including workflow automation with n8n and Dify.
+B.Sc. in Computer Science (GPA 3.97) and guest lecturer on RAG.}
 
 %---------- EXPERIENCE ----------
 \section{Experience}
@@ -91,79 +91,47 @@ and GitLab CI/CD with Docker. Guest lecturer on RAG systems; B.Sc. Computer Scie
 
     \resumeSubheading
       {Backend AI Engineer}{May 2026 -- Present}
-      {Bank for Agriculture and Agricultural Co-operatives (BAAC), Head Office}{Bangkok}
+      {Bank for Agriculture and Agricultural Co-operatives (BAAC)}{Bangkok}
       \resumeItemListStart
-        \resumeItem{Develop \textbf{BAAC Hermes}, an internal RAG chatbot (LangGraph, Qdrant, BGE-M3, Typhoon2, FastAPI); implement \textbf{RBAC} and \textbf{LLM guardrails} so answers respect document access rights}
-        \resumeItem{Build and maintain \textbf{OmniMail Gateway}, a centralized email service shared by multiple internal systems}
-        \resumeItem{Build \textbf{HR Engine API} (FastAPI, MongoDB/Beanie) with Docling-based PDF extraction for HR documents}
-        \resumeItem{Contribute to \textbf{HR Allocate}, a multi-step employee transfer and approval system (Next.js, Express, MongoDB) with audit logging and iAuthenX SSO, designed for PDPA compliance}
-        \resumeItem{Integrate an AI-based OCR service and OAuth 2.0 into the \textbf{Employee Welfare Reimbursement System}}
-        \resumeItem{Maintain \textbf{GitLab CI/CD} for several services: Docker builds, Harbor image vulnerability scanning, tag-triggered deployments on self-managed runners}
-        \resumeItem{Harden Express services (CORS and security headers) and refactor core request-management components}
+        \resumeItem{Build and maintain internal RAG-based AI systems for organizational knowledge sharing}
+        \resumeItem{Fine-tune LLMs on domain data and serve them to staff}
+        \resumeItem{Develop internal web applications and maintain CI/CD pipelines with Docker}
       \resumeItemListEnd
-      \resumeStack{Python, FastAPI, LangGraph, Qdrant, Next.js, Express, MongoDB, Docker, GitLab CI/CD, Harbor, OAuth 2.0/OIDC}
 
     \resumeSubheading
-      {Software Engineer (Automation)}{Oct 2025 -- Apr 2026}
-      {Freewill Solutions Co., Ltd.}{Bangkok}
+      {Software Engineer}{Oct 2025 -- Apr 2026}
+      {Freewill Solutions Company Limited}{Bangkok}
       \resumeItemListStart
-        \resumeItem{Designed automated HR workflows with \textbf{n8n} and \textbf{Dify}, using LLMs to screen and rank candidates and cut manual screening time}
-        \resumeItem{Wrote JavaScript nodes connecting external APIs, webhooks, and business logic inside n8n}
-        \resumeItem{Built CI/CD pipelines for continuous deployment of automation workflows}
-        \resumeItem{Worked with HR teams to map bottlenecks and turn requirements into automated solutions}
+        \resumeItem{Designed automated HR workflows with n8n and Dify for candidate screening and recruitment}
+        \resumeItem{Integrated LLMs into HR pipelines to evaluate and filter candidates, reducing manual screening time}
+        \resumeItem{Built CI/CD pipelines and JavaScript integrations connecting APIs and business logic}
       \resumeItemListEnd
-      \resumeStack{n8n, Dify, JavaScript, LLM APIs, REST, Webhooks, CI/CD}
 
     \resumeSubheading
-      {Developer (Research Assistant)}{Oct 2024 -- Sep 2025}
+      {Research Assistant}{Oct 2024 -- Sep 2025}
       {Rajamangala University of Technology Lanna (RMUTL)}{Nan}
       \resumeItemListStart
-        \resumeItem{Turned research outputs into working software, including a web platform based on ceramic-pattern research}
-        \resumeItem{Integrated LINE API for real-time communication and product exchange between buyers and sellers}
+        \resumeItem{Turned academic research into software, including a web application based on ceramic pattern research}
+        \resumeItem{Integrated LINE API for real-time communication between buyers and sellers}
       \resumeItemListEnd
 
     \resumeSubheading
-      {LLM Developer (Co-op Internship)}{Jun 2024 -- Sep 2024}
-      {Bank for Agriculture and Agricultural Co-operatives (BAAC), Head Office}{Bangkok}
+      {Cooperative Education Student (Internship)}{Jun 2024 -- Sep 2024}
+      {Bank for Agriculture and Agricultural Co-operatives (BAAC)}{Bangkok}
       \resumeItemListStart
-        \resumeItem{Built a proof-of-concept RAG chatbot for the credit department answering financial-policy and loan questions}
-        \resumeItem{Developed FastAPI backend with LangChain + OpenAI; delivered to staff via LINE Messaging API}
-        \resumeItem{Fine-tuned language models on financial-domain data to improve answer relevance}
+        \resumeItem{Developed a proof-of-concept chatbot for internal policy questions}
+        \resumeItem{Built FastAPI backend services with LangChain and OpenAI, connected to LINE Messaging API}
+        \resumeItem{Fine-tuned language models on domain data to improve answer relevance}
       \resumeItemListEnd
 
     \resumeSubheading
       {Teaching Assistant (Part-time)}{Jun 2023 -- Oct 2025}
       {Rajamangala University of Technology Lanna (RMUTL)}{Nan}
       \resumeItemListStart
-        \resumeItem{Ran lab sessions in Programming, Web Development, Database, and Network/Linux ($\sim$2 days/week)}
+        \resumeItem{Supported Programming, Web Development, Database and Network/OS lab sessions ($\sim$2 days/week)}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
-
-%---------- PROJECTS ----------
-\section{Projects}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{LannaFinChat -- AI Financial Assistant} $|$ \emph{Python, LangChain, Qdrant, Next.js, LINE API}}{2025}
-          \resumeItemListStart
-            \resumeItem{RAG chatbot for RMUTL Finance Department answering reimbursement and policy questions via LINE, with semantic search over policy documents}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{NCD Public Health LINE Chatbot} $|$ \emph{FastAPI, LangChain, PostgreSQL, LINE Bot}}{2025}
-          \resumeItemListStart
-            \resumeItem{LINE bot letting community health volunteers at Nan Hospital record and update patient data, reducing paperwork in rural areas}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{Customer Analysis Platform} $|$ \emph{Next.js, FastAPI, LangChain, OpenAI, PostgreSQL, LINE OA}}{2025}
-          \resumeItemListStart
-            \resumeItem{Analytics platform for SMEs with natural-language querying of sales data and insights pushed through LINE OA}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{OCR Lottery Verification -- Red Cross Nan} $|$ \emph{FastAPI, EasyOCR, PostgreSQL}}{2024}
-          \resumeItemListStart
-            \resumeItem{Mobile web app verifying lottery tickets by camera OCR with manual-entry fallback and server-side cross-checking}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
 
 %---------- EDUCATION ----------
 \section{Education}
@@ -173,29 +141,58 @@ and GitLab CI/CD with Docker. Guest lecturer on RAG systems; B.Sc. Computer Scie
       {B.Sc. in Computer Science -- GPA 3.97}{Jun 2022 -- Oct 2025}
   \resumeSubHeadingListEnd
 
+%---------- PROJECTS ----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{LannaFinChat -- AI Financial Assistant} $|$ \emph{Python, LangChain, OpenAI, Qdrant, Next.js, LINE API}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a RAG chatbot for the RMUTL Finance Department on reimbursement procedures and manuals}
+        \resumeItem{Built a Next.js and Tailwind CSS frontend with LINE API integration for staff}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Customer Analysis Platform} $|$ \emph{Next.js, FastAPI, LangChain, OpenAI, PostgreSQL, LINE OA}}{2025}
+      \resumeItemListStart
+        \resumeItem{Developed a full-stack platform for SMEs to analyze customer behavior and product performance}
+        \resumeItem{Enabled natural-language queries on business data, with insights delivered through LINE}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{NCD Public Health LINE Chatbot} $|$ \emph{FastAPI, LangChain, PostgreSQL, LINE Bot}}{2025}
+      \resumeItemListStart
+        \resumeItem{Developed a LINE Bot for community health volunteers at Nan Hospital to collect patient data}
+        \resumeItem{Enabled volunteers to update patient records through LINE, reducing paperwork in rural areas}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{OCR Lottery Verification -- Red Cross Nan} $|$ \emph{FastAPI, Python, EasyOCR, PostgreSQL}}{2024}
+      \resumeItemListStart
+        \resumeItem{Developed a mobile-responsive web app to verify lottery tickets by camera scan or manual input}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Lecturer \& AI Trainer, AI Inventor Program}}{2024}
+      \resumeItemListStart
+        \resumeItem{Delivered a full-day training on RAG architecture, vector databases and LLM integration}
+      \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
 %---------- SKILLS ----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, JavaScript, TypeScript, Java, Bash} \\
-     \textbf{AI / LLM}{: LangChain, LangGraph, LlamaIndex, Hugging Face, Unsloth, Ollama, RAG, LLM fine-tuning, guardrails} \\
-     \textbf{Backend \& Frontend}{: FastAPI, Node.js/Express, REST APIs, Next.js, React, Tailwind CSS} \\
-     \textbf{Data}{: PostgreSQL, MySQL, MongoDB, Redis, Qdrant, MinIO, Apache Airflow} \\
-     \textbf{DevOps \& Infra}{: Docker, GitLab CI/CD, GitHub Actions, Jenkins, Harbor, NGINX, Terraform, k6, Linux} \\
-     \textbf{Cloud \& Self-hosted}{: AWS, DigitalOcean, Vercel, Cloudflare, Proxmox, Grafana} \\
+     \textbf{Core}{: Python, FastAPI, LangChain, RAG, Docker} \\
+     \textbf{AI}{: LLM Fine-tuning, Hugging Face, Unsloth, LlamaIndex, Ollama, Qdrant} \\
+     \textbf{Web}{: TypeScript, JavaScript, Next.js, React, Node.js, Tailwind CSS} \\
+     \textbf{Data}{: PostgreSQL, MongoDB, MySQL, Redis} \\
+     \textbf{DevOps \& Cloud}{: GitHub Actions, GitLab CI/CD, NGINX, Terraform, Linux, AWS} \\
      \textbf{Automation}{: n8n, Dify}
     }}
  \end{itemize}
 
-%---------- CERTS & ACHIEVEMENTS ----------
-\section{Certifications \& Achievements}
+%---------- CERTIFICATIONS & LANGUAGES ----------
+\section{Certifications \& Languages}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Certifications}{: AWS re/Start Graduate (2025); Super AI Engineer Season 4, AI Developer (2024);
-       AI Beginner \& AI Engineer, AIAT (2024); Microsoft SC-200 Security Operations Analyst (2024)} \\
-     \textbf{Awards}{: Winner, RMUTL Mini Hackathon; Winner, C/C++ Programming Competition (Nan);
-       Runner-up, C/C++ Programming Competition (Lampang); Participant, NSC 2023} \\
-     \textbf{Speaking}{: Guest lecturer, full-day training on RAG systems and LLM integration, AI Inventor Program (2024)} \\
+     \textbf{Certifications}{: AWS re/Start Graduate (2025); Super AI Engineer, Season 4 AI Developer (2024);
+       AI Beginner \& AI Engineer, AIAT (2024); SC-200: Microsoft Security Operations Analyst (2024)} \\
      \textbf{Languages}{: Thai (native), English (basic conversational)}
     }}
  \end{itemize}

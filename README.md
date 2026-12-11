@@ -6,10 +6,10 @@
 
 Building production RAG chatbots, LLM automation and self-hosted infrastructure.
 
-[![Download CV](https://img.shields.io/badge/Download_CV-PDF_·_2_pages-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/JeerasakAnanta/JeerasakAnanta/raw/main/docs/cv_jeerasak.pdf)
+[![Download CV](https://img.shields.io/badge/Download_CV-PDF_·_1_page-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/JeerasakAnanta/JeerasakAnanta/raw/main/docs/cv_jeerasak.pdf)
 [![View CV](https://img.shields.io/badge/View_CV-Online-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/JeerasakAnanta/JeerasakAnanta/blob/main/docs/cv_jeerasak.pdf)
 
-<sub>Updated Oct 2026 · English · A4 · [LaTeX source](docs/cv_jeerasak.tex)</sub>
+<sub>Updated Dec 2026 · English · A4 · [LaTeX source](docs/cv_jeerasak.tex)</sub>
 
 [About](#-about-me) · [Experience](#-experience) · [Projects](#-featured-projects) · [Tech Stack](#%EF%B8%8F-tech-stack) · [Achievements](#-achievements) · [Contact](#-connect-with-me)
 
@@ -52,13 +52,9 @@ class JeerasakAnanta:
 <details open>
 <summary><b>Backend AI Engineer @ BAAC</b> — highlights</summary>
 
-- Develop **BAAC Hermes**, an internal RAG chatbot (LangGraph, Qdrant, BGE-M3, Typhoon2, FastAPI) with **RBAC** and **LLM guardrails** so answers respect document access rights
-- Build and maintain **OmniMail Gateway**, a centralized email service shared by multiple internal systems
-- Build **HR Engine API** (FastAPI, MongoDB/Beanie) with Docling-based PDF extraction for HR documents
-- Contribute to **HR Allocate**, a multi-step employee transfer and approval system (Next.js, Express, MongoDB) with audit logging and iAuthenX SSO, designed for PDPA compliance
-- Integrate an AI-based OCR service and OAuth 2.0 into the **Employee Welfare Reimbursement System**
-- Maintain **GitLab CI/CD** for several services: Docker builds, Harbor image vulnerability scanning, tag-triggered deployments on self-managed runners
-- Harden Express services (CORS and security headers) and refactor core request-management components
+- Build and maintain internal **RAG-based AI systems** for organizational knowledge sharing
+- Fine-tune LLMs on domain data and serve them to staff
+- Develop internal web applications and maintain **CI/CD pipelines** with Docker
 
 </details>
 
@@ -77,13 +73,12 @@ class JeerasakAnanta:
 
 | Project | What it does | Stack |
 | ------- | ------------ | ----- |
-| 🧠 **BAAC Hermes** | Internal RAG chatbot with RBAC and LLM guardrails so answers respect document access rights. | `LangGraph` `Qdrant` `BGE-M3` `Typhoon2` `FastAPI` |
-| 🧑‍💼 **HR Allocate** | Multi-step employee transfer and approval system with audit logging and SSO, designed for PDPA compliance. | `Next.js` `Express` `MongoDB` |
+| 🧠 **Internal Knowledge Assistant (RAG)** | RAG chatbot for searching knowledge inside an organization. | `Python` `FastAPI` `LangChain` `RAG` |
 | 🏦 **LannaFinChat** — AI Financial Assistant | RAG chatbot for the RMUTL Finance Dept. Answers reimbursement and policy questions via LINE with semantic search over policy documents. | `Python` `LangChain` `Qdrant` `Next.js` `LINE API` |
 | 🏥 **NCD Public Health LINE Chatbot** | LINE bot for community health volunteers at Nan Hospital to record and update patient data, reducing rural paperwork. | `FastAPI` `LangChain` `PostgreSQL` `LINE Bot` |
 | 📊 **Customer Analysis Platform** | Analytics platform for SMEs with natural-language querying of sales data and insights pushed through LINE OA. | `Next.js` `FastAPI` `LangChain` `OpenAI` `PostgreSQL` `LINE OA` |
 | 🎟️ **OCR Lottery Verification** — [GitHub](https://github.com/JeerasakAnanta/redcross_lottery_nan) | Mobile web app that verifies Red Cross Nan lottery tickets via camera OCR, with manual-entry fallback and server-side cross-checking. | `FastAPI` `EasyOCR` `PostgreSQL` |
-| 🤖 **BAAC LLM-RAG Chatbot** | RAG chatbot for the BAAC credit department answering financial-policy and loan questions, fine-tuned on financial domain data, delivered via LINE Messaging API. | `FastAPI` `LangChain` `OpenAI` `LINE API` |
+| 🤖 **Policy Chatbot** (internship proof of concept) | Chatbot for internal policy questions, with models fine-tuned on domain data, delivered via LINE Messaging API. | `FastAPI` `LangChain` `OpenAI` `LINE API` |
 | 🧑‍🏫 **Guest Lecturer — AI Inventor Program** (2024) | Full-day training on RAG systems, vector databases and practical LLM integration. | `RAG` `Vector DB` `LLM` |
 
 ---
