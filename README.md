@@ -4,7 +4,7 @@
 
 # Hi there, I'm **Jeerasak Ananta** 👋
 
-### Software Engineer · HomeLab Enthusiast
+### Backend AI Engineer · HomeLab Enthusiast
 
 Building production RAG chatbots, LLM automation and self-hosted infrastructure.
 
@@ -76,10 +76,13 @@ class JeerasakAnanta:
 | Project | What it does | Stack |
 | ------- | ------------ | ----- |
 | 🧠 **Internal Knowledge Assistant (RAG)** | RAG chatbot for searching knowledge inside an organization. | `Python` `FastAPI` `LangChain` `RAG` |
-| 🏦 **LannaFinChat** — AI Financial Assistant | RAG chatbot for the RMUTL Finance Dept. Answers reimbursement and policy questions via LINE with semantic search over policy documents. | `Python` `LangChain` `Qdrant` `Next.js` `LINE API` |
+| 🗺️ **MonNan365** — [Live App](https://monnan.jeerasakananta.dev) | AI trip planner for Nan province (Nan Beyond Seasons Challenge 2026) generating day-by-day itineraries with timelines and interactive maps. | `Next.js` `TypeScript` `Supabase` `OpenRouter` `Leaflet` `Docker` |
+| 🏦 **LannaFinChat** — [GitHub](https://github.com/JeerasakAnanta/cs_project) | RAG chatbot for the RMUTL Finance Dept. Answers reimbursement and policy questions via LINE with semantic search over policy documents. | `Python` `LangChain` `Qdrant` `Next.js` `LINE API` |
+| 🧪 **Self-Hosted HomeLab** — [GitHub](https://github.com/JeerasakAnanta/homelab) | Single-VPS infrastructure as code running 47 standalone Docker Compose stacks for AI, CI/CD, observability and private networking. | `Docker Compose` `Traefik` `Cloudflare` `Tailscale` `Prometheus` `Grafana` `Ollama` |
 | 🏥 **NCD Public Health LINE Chatbot** | LINE bot for community health volunteers at Nan Hospital to record and update patient data, reducing rural paperwork. | `FastAPI` `LangChain` `PostgreSQL` `LINE Bot` |
 | 📊 **Customer Analysis Platform** | Analytics platform for SMEs with natural-language querying of sales data and insights pushed through LINE OA. | `Next.js` `FastAPI` `LangChain` `OpenAI` `PostgreSQL` `LINE OA` |
 | 🎟️ **OCR Lottery Verification** — [GitHub](https://github.com/JeerasakAnanta/redcross_lottery_nan) | Mobile web app that verifies Red Cross Nan lottery tickets via camera OCR, with manual-entry fallback and server-side cross-checking. | `FastAPI` `EasyOCR` `PostgreSQL` |
+| 💪 **Calisthenics Workout Planner** — [Live App](https://workout.jeerasakananta.dev/) | Web app for building and following calisthenics schedules from starter templates paired with a running routine. | `Web App` |
 | 🤖 **Policy Chatbot** (internship proof of concept) | Chatbot for internal policy questions, with models fine-tuned on domain data, delivered via LINE Messaging API. | `FastAPI` `LangChain` `OpenAI` `LINE API` |
 | 🧑‍🏫 **Guest Lecturer — AI Inventor Program** (2024) | Full-day training on RAG systems, vector databases and practical LLM integration. | `RAG` `Vector DB` `LLM` |
 
@@ -94,7 +97,7 @@ class JeerasakAnanta:
 | **Backend**          | FastAPI · Node.js / Express · REST APIs                                                        |
 | **Frontend**         | Next.js · React · Tailwind CSS                                                                 |
 | **Data**             | PostgreSQL · MySQL · MongoDB · Redis · MinIO · Airflow                                         |
-| **DevOps & Infra**   | Docker · GitLab CI/CD · GitHub Actions · Jenkins · Harbor · NGINX · Terraform · k6 · Linux     |
+| **DevOps & Infra**   | Docker · GitLab CI/CD · GitHub Actions · Jenkins · Traefik · NGINX · Terraform · k6 · Linux    |
 | **Cloud & Self-hosted** | AWS · DigitalOcean · Vercel · Cloudflare · Proxmox · Grafana                                |
 | **Automation**       | n8n · Dify                                                                                     |
 
@@ -142,6 +145,8 @@ class JeerasakAnanta:
 [![Email](https://img.shields.io/badge/Email-jeerasakananta@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeerasakananta@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jeerasakananta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeerasakananta/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-jeerasakananta.dev-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://www.jeerasakananta.dev)
+[![Services](https://img.shields.io/badge/Services-Hire_Me-10B981?style=for-the-badge&logo=Handshake&logoColor=white)](https://www.jeerasakananta.dev/en/services)
+[![Blog](https://img.shields.io/badge/Blog-blog.jeerasakananta.dev-F59E0B?style=for-the-badge&logo=rss&logoColor=white)](https://blog.jeerasakananta.dev/)
 [![Medium](https://img.shields.io/badge/Medium-@jeerasakananta-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jeerasakananta_1762)
 
 </div>
